@@ -53,7 +53,7 @@ DevOps professionals need a structured approach to track their learning journey,
 
 Clone the repository:
 ```bash
-git clone https://github.com/[username]/devopsproject-career-planner.git
+git clone https://github.com/SamarChaubey/devopsproject-career-planner.git
 cd devopsproject-career-planner
 ```
 
@@ -69,7 +69,7 @@ Access the application:
 
 Clone the repository:
 ```bash
-git clone https://github.com/[username]/devopsproject-career-planner.git
+git clone https://github.com/SamarChaubey/devopsproject-career-planner.git
 cd devopsproject-career-planner
 ```
 

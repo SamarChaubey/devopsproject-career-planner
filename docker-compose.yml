@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  devops-planner:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile
+    container_name: devops-career-planner
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app
+    environment:
+      - STREAMLIT_SERVER_HEADLESS=true
+      - STREAMLIT_SERVER_RUNONCE=true
+    networks:
+      - devops-network
+
+networks:
+  devops-network:
+    driver: bridge
